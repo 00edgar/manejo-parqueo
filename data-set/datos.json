@@ -1,0 +1,7 @@
+const libros=[ 
+    { "titulo": "Juventud en éxtasis", "autor": "Carlos Cuauhtémoc Sánchez", "genero": "Novela / Superación personal juvenil", "edicion": "Reimpresa","editorial": "Ediciones Selectas Diamante","paginas": 192 },
+    { "titulo": "Los ojos de mi princesa", "autor": "Carlos Cuauhtémoc Sánchez", "genero": "Novela romántica juvenil", "edicion": "Varias ediciones reimpresas", "editorial": "Ediciones Selectas Diamante", "paginas": 224 },
+    { "titulo": "Un grito desesperado", "autor": "Carlos Cuauhtémoc Sánchez", "genero": "Novela de superación familiar", "edicion": "Abreviada y reimpresa", "editorial": "Ediciones Selectas Diamante", "paginas": 192 },
+    { "titulo": "En pie de guerra", "autor": "Carlos Cuauhtémoc Sánchez", "genero": "Novela juvenil / Prevención de drogas", "edicion": "Reimpresa", "editorial": "Ediciones Selectas Diamante", "paginas": 192 },
+    { "titulo": "Dirigentes del mundo futuro", "autor": "Carlos Cuauhtémoc Sánchez", "genero": "Novela pedagógica / Educación", "edicion": "Edición 2000", "editorial": "Ediciones Selectas Diamante", "paginas": 220 }
+]
